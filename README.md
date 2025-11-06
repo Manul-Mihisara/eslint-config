@@ -4,12 +4,12 @@ General Typescript ESLint Rules I use.
 
 To use in your project:
 ```
-yarn add git+https://github.com/adiwajshing/eslint-config
+yarn add git+https://github.com/Manul-Mihisara/eslint-config
 ```
 
 Then create an `eslint.config.mjs` like (can also be a yaml or js):
 ``` js
-import config from '@adiwajshing/eslint-config'
+import config from '@Manul-Mihisara/eslint-config'
 import { defineConfig } from 'eslint/config';
 
 export default defineConfig(
